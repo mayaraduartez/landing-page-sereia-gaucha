@@ -2,9 +2,16 @@
   "name": "Sereia Gaúcha Cosméticos",
   "place": "Bagé, Rio Grande do Sul, Brasil",
   "instagram": "https://www.instagram.com/sereiagauchaof/",
-  "founderName": null,
+  "founderName": "Tainá Brito",
   "founderBiography": "Sonhava em ser oceanóloga e prestou vestibular por dois anos. Incentivada pela mãe, estudou estética. Começou a maquiar aos 16 anos, auxiliando a mãe, sua primeira professora. Descobriu a paixão pela educação ao lecionar no técnico de estética em Bagé, criou cursos próprios de automaquiagem e maquiagem profissional e desenvolveu o método Efeito Magnético. Realizou o sonho da própria marca com a Sereia Gaúcha Cosméticos.",
   "whatsapp": null,
   "storeUrl": null,
-  "privacyPolicy": null
+  "privacyPolicy": null,
+  "founderRoles": [
+    "Maquiadora",
+    "Educadora",
+    "Palestrante",
+    "Fundadora"
+  ],
+  "founderImage": "assets/images/taina-brito.webp"
 }
