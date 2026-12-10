@@ -1,0 +1,50 @@
+/* A jornada começa na superfície e atravessa diferentes profundidades do oceano. */
+#essencia {
+  background: radial-gradient(ellipse at 15% 36%, #287c6d70, transparent 60%), linear-gradient(180deg,#07444c 0%,#145c55 42%,#103e42 100%);
+}
+#produtos {
+  background: radial-gradient(ellipse at 50% 10%,#246b8955,transparent 58%),linear-gradient(180deg,#103e42,#103b54 32%,#102d47 72%,#12364d);
+}
+#pele {
+  background: radial-gradient(ellipse at 24% 45%,#438d8c88,transparent 58%),linear-gradient(180deg,#12364d,#184f62 48%,#203f52);
+}
+#gloss {
+  background: radial-gradient(ellipse at 78% 47%,#af78804d,transparent 58%),radial-gradient(ellipse at 15% 60%,#bd987447,transparent 52%),linear-gradient(180deg,#203f52,#534050 49%,#193c50);
+}
+#magic {
+  background: radial-gradient(ellipse at 76% 50%,#3b7e9e85,transparent 50%),linear-gradient(180deg,#193c50,#13253f 55%,#263b46);
+  padding-bottom:155px;
+}
+#criadora {
+  background: radial-gradient(ellipse at 10% 40%,#fff5e3,transparent 64%),linear-gradient(180deg,#e4cdb0,#f4e8d2 35%,#e8d6b9);
+  padding-top:145px;
+}
+.gallery {
+  background: radial-gradient(ellipse at 50% 25%,#27527688,transparent 62%),linear-gradient(180deg,#142b3e,#10263f 55%,#153a50);
+  padding-top:145px;
+}
+#comunidade {
+  background: radial-gradient(ellipse at 50% 22%,#369d9166,transparent 65%),linear-gradient(180deg,#153a50,#1c666c 60%,#327f7e);
+  padding-bottom:145px;
+}
+#contato {
+  background: radial-gradient(ellipse at 50% 5%,#fff6df99,transparent 72%),linear-gradient(180deg,#c5e5dc,#e5eee0 38%,#e9dfc9);
+  padding-top:145px;
+}
+/* Ondas delimitam as mudanças de profundidade sem criar cortes retos. */
+.journey-wave {
+  position:absolute;inset:0 0 auto;height:clamp(46px,7vw,96px);
+  pointer-events:none;z-index:1;overflow:hidden;
+}
+.journey-wave svg {display:block;width:100%;height:100%}
+#criadora .journey-wave {color:#263b46}
+.gallery .journey-wave {color:#e8d6b9}
+#contato .journey-wave {color:#327f7e}
+@media(max-width:900px){
+  #magic {padding-bottom:90px}
+  #criadora,.gallery,#contato {padding-top:105px}
+  #comunidade {padding-bottom:90px}
+}
+@media(prefers-reduced-motion:reduce){
+  .journey-wave {animation:none}
+}
