@@ -15,7 +15,7 @@
  .hero-art{width:min(72%,330px);margin:0 auto 15px}
  .art-caption{position:relative;bottom:auto;grid-area:1/1;align-self:end;transform:translateY(24px);font-size:9px;max-width:100%;letter-spacing:.12em}
  .hero-art img,.hero-art .orbit{grid-area:1/1}
- .hero-water{inset:0;background:repeating-radial-gradient(ellipse at 65% -20%,transparent 0 35px,#b2f9eb0d 37px 38px,transparent 41px 68px);mask-image:none;-webkit-mask-image:none;animation:none;transform:none;opacity:.65;pointer-events:none}
+ .hero-water{inset:0;background:none;mask-image:none;-webkit-mask-image:none;animation:none;transform:none;opacity:.65;pointer-events:none}
  .ocean-rays{display:none}
  #ocean{opacity:.4}
  .wave{height:48px;bottom:-1px;pointer-events:none;overflow:hidden}
@@ -49,4 +49,19 @@
  .hero-art .art-caption{position:absolute;bottom:-20px;left:0;right:0;transform:none}
  .hero-art{margin-bottom:22px}
  .header .wordmark{min-width:0}
+}
+
+/* Movimento aquático leve, sem redimensionar ou deslocar o fundo no celular. */
+@keyframes mobile-rays {from{opacity:.68}to{opacity:1}}
+@keyframes mobile-wave {from{transform:translateX(-2%)}to{transform:translateX(2%)}}
+@media(max-width:900px){
+ #ocean{opacity:.85;pointer-events:none}
+ .hero-water{background:none;animation:none;opacity:.8}
+ /* Raios solares convergem acima da superfície e desaparecem gradualmente na profundidade. */
+ .hero-water:before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 68% 0%,rgba(238,255,224,.34),rgba(190,249,225,.12) 22%,transparent 55%);opacity:.8}
+ .hero-water:after{content:'';position:absolute;inset:0;pointer-events:none;background:conic-gradient(from 115deg at 68% -8%,transparent 0deg,rgba(222,255,235,.03) 7deg,rgba(222,255,235,.19) 13deg,rgba(222,255,235,.05) 19deg,transparent 26deg,rgba(232,255,238,.23) 33deg,rgba(232,255,238,.06) 43deg,transparent 50deg,rgba(203,252,233,.16) 61deg,transparent 71deg,rgba(222,255,235,.14) 83deg,transparent 96deg);-webkit-mask-image:linear-gradient(to bottom,#000 0%,rgba(0,0,0,.8) 25%,rgba(0,0,0,.25) 58%,transparent 84%);mask-image:linear-gradient(to bottom,#000 0%,rgba(0,0,0,.8) 25%,rgba(0,0,0,.25) 58%,transparent 84%);animation:mobile-rays 10s ease-in-out infinite alternate}
+ .wave svg{width:110%;margin-left:-5%;animation:mobile-wave 12s ease-in-out infinite alternate}
+}
+@media(max-width:900px) and (prefers-reduced-motion:reduce){
+ .hero-water,.hero-water:after,.wave svg{animation:none!important}
 }
