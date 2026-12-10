@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Gloss Sereias Gaúchas",
+    "category": "Gloss labial",
+    "description": "Coleção inspirada em mulheres que deram essência às cores, apresentada pela marca como multirreparador labial.",
+    "ingredients": [
+      "GKH",
+      "Ácido hialurônico",
+      "Pantenol"
+    ],
+    "shades": [
+      "Tata",
+      "Marcelle",
+      "Camila",
+      "Grazi",
+      "Tânia",
+      "Estela"
+    ],
+    "image": "assets/images/gloss-sereias-gauchas.webp",
+    "price": null
+  },
+  {
+    "name": "Pele de Sereia",
+    "category": "Bruma fixadora",
+    "volume": "120 ml",
+    "ingredients": [
+      "Pantenol",
+      "Extrato de semente de aveia",
+      "Aloe vera",
+      "Formadores de filme"
+    ],
+    "benefits": [
+      "Hidratação",
+      "Fixação",
+      "Viço",
+      "Glow"
+    ],
+    "image": "assets/images/pele-de-sereia.webp",
+    "price": null
+  },
+  {
+    "name": "Magic Ocean",
+    "category": null,
+    "benefits": [],
+    "image": "assets/images/criadora.webp",
+    "price": null,
+    "description": "Produto da linha de maquiagem Sereia Gaúcha.",
+    "featured": true
+  }
+]
